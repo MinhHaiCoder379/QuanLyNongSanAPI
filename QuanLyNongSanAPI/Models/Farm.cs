@@ -6,7 +6,9 @@ using System.ComponentModel.DataAnnotations.Schema;
 namespace QuanLyNongSanAPI.Models
 {
 	[Table("Farms")]
-	public class Farm
+    // test push to github
+
+    public class Farm
 	{
 		[Key]
 		public Guid Id { get; set; }
