@@ -13,5 +13,13 @@ namespace QuanLyNongSanAPI.Data
 		public DbSet<Warehouse> Warehouses { get; set; }
 		public DbSet<Shipment> Shipments { get; set; }
 		public DbSet<ShipmentItem> ShipmentItems { get; set; }
-	}
+
+        public DbSet<User> Users { get; set; }
+        public DbSet<Role> Roles { get; set; }
+        public DbSet<Distributor> Distributors { get; set; }
+        public DbSet<Retailer> Retailers { get; set; }
+        public DbSet<BatchEvent> BatchEvents { get; set; }
+        public DbSet<AuditLog> AuditLogs { get; set; }
+
+    }
 }
